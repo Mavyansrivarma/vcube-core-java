@@ -23,6 +23,7 @@ public class Array {
 		for(int i : arr) {
 			System.out.println(i);
 		}
+		sc.close();
 	}
 
 }
