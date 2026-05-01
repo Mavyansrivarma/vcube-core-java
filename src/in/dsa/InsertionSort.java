@@ -24,6 +24,7 @@ public class InsertionSort {
 			arr[j + 1] = ele;
 		}
 		System.out.println(Arrays.toString(arr));
+		sc.close();
 
 	}
 
